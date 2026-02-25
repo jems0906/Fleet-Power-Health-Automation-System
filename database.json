@@ -1,0 +1,1377 @@
+{
+  "vehicles": [
+    {
+      "id": 1,
+      "name": "Fleet-001",
+      "status": "MAINTENANCE",
+      "battery_level": 15,
+      "idle_minutes": 36,
+      "last_update_at": "2026-02-24T21:28:39.583Z"
+    },
+    {
+      "id": 2,
+      "name": "Fleet-002",
+      "status": "MAINTENANCE",
+      "battery_level": 0,
+      "idle_minutes": 28,
+      "last_update_at": "2026-02-24T21:24:12.428Z"
+    },
+    {
+      "id": 3,
+      "name": "Fleet-003",
+      "status": "MAINTENANCE",
+      "battery_level": 0,
+      "idle_minutes": 33,
+      "last_update_at": "2026-02-24T21:24:17.424Z"
+    },
+    {
+      "id": 4,
+      "name": "Fleet-004",
+      "status": "MAINTENANCE",
+      "battery_level": 0,
+      "idle_minutes": 41,
+      "last_update_at": "2026-02-24T21:24:17.435Z"
+    },
+    {
+      "id": 5,
+      "name": "Fleet-005",
+      "status": "MAINTENANCE",
+      "battery_level": 0,
+      "idle_minutes": 9,
+      "last_update_at": "2026-02-24T21:24:12.456Z"
+    }
+  ],
+  "vehicle_state_history": [
+    {
+      "id": 1,
+      "vehicle_id": 2,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Battery charged to 95%",
+      "created_at": "2026-02-24T21:09:44.860Z"
+    },
+    {
+      "id": 2,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:10:24.907Z"
+    },
+    {
+      "id": 3,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:10:24.911Z"
+    },
+    {
+      "id": 4,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:10:24.915Z"
+    },
+    {
+      "id": 5,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:10:24.919Z"
+    },
+    {
+      "id": 6,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:10:24.922Z"
+    },
+    {
+      "id": 7,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 33 minutes",
+      "created_at": "2026-02-24T21:10:29.910Z"
+    },
+    {
+      "id": 8,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 8%",
+      "created_at": "2026-02-24T21:10:29.912Z"
+    },
+    {
+      "id": 9,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 13%",
+      "created_at": "2026-02-24T21:10:49.889Z"
+    },
+    {
+      "id": 10,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 12%",
+      "created_at": "2026-02-24T21:10:59.907Z"
+    },
+    {
+      "id": 11,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "CHARGING",
+      "reason": "Manual charging initiated",
+      "created_at": "2026-02-24T21:11:19.924Z"
+    },
+    {
+      "id": 12,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 15%",
+      "created_at": "2026-02-24T21:11:24.939Z"
+    },
+    {
+      "id": 13,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:11:24.942Z"
+    },
+    {
+      "id": 14,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:11:24.944Z"
+    },
+    {
+      "id": 15,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:11:24.946Z"
+    },
+    {
+      "id": 16,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:11:24.948Z"
+    },
+    {
+      "id": 17,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:11:24.950Z"
+    },
+    {
+      "id": 18,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 11%",
+      "created_at": "2026-02-24T21:11:29.939Z"
+    },
+    {
+      "id": 19,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 8%",
+      "created_at": "2026-02-24T21:11:29.942Z"
+    },
+    {
+      "id": 20,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 34 minutes",
+      "created_at": "2026-02-24T21:11:29.945Z"
+    },
+    {
+      "id": 21,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 4%",
+      "created_at": "2026-02-24T21:11:29.947Z"
+    },
+    {
+      "id": 22,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 15%",
+      "created_at": "2026-02-24T21:11:34.942Z"
+    },
+    {
+      "id": 23,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 14%",
+      "created_at": "2026-02-24T21:11:49.920Z"
+    },
+    {
+      "id": 24,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:12:04.947Z"
+    },
+    {
+      "id": 25,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:12:04.949Z"
+    },
+    {
+      "id": 26,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:12:04.952Z"
+    },
+    {
+      "id": 27,
+      "vehicle_id": 4,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:12:04.954Z"
+    },
+    {
+      "id": 28,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:12:04.957Z"
+    },
+    {
+      "id": 29,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 11%",
+      "created_at": "2026-02-24T21:12:09.956Z"
+    },
+    {
+      "id": 30,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 7%",
+      "created_at": "2026-02-24T21:12:09.959Z"
+    },
+    {
+      "id": 31,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 4%",
+      "created_at": "2026-02-24T21:12:09.963Z"
+    },
+    {
+      "id": 32,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 35 minutes",
+      "created_at": "2026-02-24T21:12:09.969Z"
+    },
+    {
+      "id": 33,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:12:09.972Z"
+    },
+    {
+      "id": 34,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 8%",
+      "created_at": "2026-02-24T21:12:14.966Z"
+    },
+    {
+      "id": 35,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:13:45.034Z"
+    },
+    {
+      "id": 36,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:13:45.038Z"
+    },
+    {
+      "id": 37,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:13:45.041Z"
+    },
+    {
+      "id": 38,
+      "vehicle_id": 4,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:13:45.044Z"
+    },
+    {
+      "id": 39,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:13:45.048Z"
+    },
+    {
+      "id": 40,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 7%",
+      "created_at": "2026-02-24T21:13:50.037Z"
+    },
+    {
+      "id": 41,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 3%",
+      "created_at": "2026-02-24T21:13:50.042Z"
+    },
+    {
+      "id": 42,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:13:50.047Z"
+    },
+    {
+      "id": 43,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 36 minutes",
+      "created_at": "2026-02-24T21:13:50.051Z"
+    },
+    {
+      "id": 44,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:13:50.053Z"
+    },
+    {
+      "id": 45,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 2%",
+      "created_at": "2026-02-24T21:13:55.035Z"
+    },
+    {
+      "id": 46,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:16:22.111Z"
+    },
+    {
+      "id": 47,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:16:22.113Z"
+    },
+    {
+      "id": 48,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:16:22.115Z"
+    },
+    {
+      "id": 49,
+      "vehicle_id": 4,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:16:22.117Z"
+    },
+    {
+      "id": 50,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:16:22.119Z"
+    },
+    {
+      "id": 51,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 3%",
+      "created_at": "2026-02-24T21:16:27.111Z"
+    },
+    {
+      "id": 52,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:16:27.116Z"
+    },
+    {
+      "id": 53,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:16:27.119Z"
+    },
+    {
+      "id": 54,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 37 minutes",
+      "created_at": "2026-02-24T21:16:27.124Z"
+    },
+    {
+      "id": 55,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:16:27.126Z"
+    },
+    {
+      "id": 56,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:16:32.113Z"
+    },
+    {
+      "id": 57,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "CHARGING",
+      "reason": "Maintenance completed - starting charge cycle",
+      "created_at": "2026-02-24T21:17:12.163Z"
+    },
+    {
+      "id": 58,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 13%",
+      "created_at": "2026-02-24T21:17:17.177Z"
+    },
+    {
+      "id": 59,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "CHARGING",
+      "reason": "Maintenance completed - starting charge cycle",
+      "created_at": "2026-02-24T21:17:47.181Z"
+    },
+    {
+      "id": 60,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:17:52.179Z"
+    },
+    {
+      "id": 61,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:17:52.182Z"
+    },
+    {
+      "id": 62,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:17:52.185Z"
+    },
+    {
+      "id": 63,
+      "vehicle_id": 4,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:17:52.187Z"
+    },
+    {
+      "id": 64,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:17:52.191Z"
+    },
+    {
+      "id": 65,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:17:57.184Z"
+    },
+    {
+      "id": 66,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 30 minutes",
+      "created_at": "2026-02-24T21:17:57.188Z"
+    },
+    {
+      "id": 67,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 38 minutes",
+      "created_at": "2026-02-24T21:17:57.192Z"
+    },
+    {
+      "id": 68,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:17:57.197Z"
+    },
+    {
+      "id": 69,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 15%",
+      "created_at": "2026-02-24T21:18:02.192Z"
+    },
+    {
+      "id": 70,
+      "vehicle_id": 3,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:18:02.197Z"
+    },
+    {
+      "id": 71,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:18:02.204Z"
+    },
+    {
+      "id": 72,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:18:07.200Z"
+    },
+    {
+      "id": 73,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:18:07.203Z"
+    },
+    {
+      "id": 74,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:18:07.207Z"
+    },
+    {
+      "id": 75,
+      "vehicle_id": 4,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:18:07.212Z"
+    },
+    {
+      "id": 76,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:18:07.216Z"
+    },
+    {
+      "id": 77,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 11%",
+      "created_at": "2026-02-24T21:18:12.212Z"
+    },
+    {
+      "id": 78,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:18:12.217Z"
+    },
+    {
+      "id": 79,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 31 minutes",
+      "created_at": "2026-02-24T21:18:12.222Z"
+    },
+    {
+      "id": 80,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 39 minutes",
+      "created_at": "2026-02-24T21:18:12.224Z"
+    },
+    {
+      "id": 81,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:18:12.228Z"
+    },
+    {
+      "id": 82,
+      "vehicle_id": 3,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:18:17.213Z"
+    },
+    {
+      "id": 83,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:18:17.218Z"
+    },
+    {
+      "id": 84,
+      "vehicle_id": 1,
+      "from_state": "MAINTENANCE",
+      "to_state": "CHARGING",
+      "reason": "Manual charging initiated",
+      "created_at": "2026-02-24T21:19:47.317Z"
+    },
+    {
+      "id": 85,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "CHARGING",
+      "reason": "Manual charging initiated",
+      "created_at": "2026-02-24T21:19:52.332Z"
+    },
+    {
+      "id": 86,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "CHARGING",
+      "reason": "Maintenance completed - starting charge cycle",
+      "created_at": "2026-02-24T21:20:22.351Z"
+    },
+    {
+      "id": 87,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Battery charged to 96%",
+      "created_at": "2026-02-24T21:20:27.353Z"
+    },
+    {
+      "id": 88,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 30 minutes",
+      "created_at": "2026-02-24T21:20:47.366Z"
+    },
+    {
+      "id": 89,
+      "vehicle_id": 1,
+      "from_state": "LOW_POWER",
+      "to_state": "CHARGING",
+      "reason": "Maintenance completed - starting charge cycle",
+      "created_at": "2026-02-24T21:21:52.470Z"
+    },
+    {
+      "id": 90,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Battery charged to 93%",
+      "created_at": "2026-02-24T21:22:22.335Z"
+    },
+    {
+      "id": 91,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 31 minutes",
+      "created_at": "2026-02-24T21:22:27.347Z"
+    },
+    {
+      "id": 92,
+      "vehicle_id": 1,
+      "from_state": "LOW_POWER",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:22:32.352Z"
+    },
+    {
+      "id": 93,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:22:32.355Z"
+    },
+    {
+      "id": 94,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:22:32.357Z"
+    },
+    {
+      "id": 95,
+      "vehicle_id": 4,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:22:32.360Z"
+    },
+    {
+      "id": 96,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:22:32.364Z"
+    },
+    {
+      "id": 97,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 32 minutes",
+      "created_at": "2026-02-24T21:22:37.355Z"
+    },
+    {
+      "id": 98,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:22:37.360Z"
+    },
+    {
+      "id": 99,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 32 minutes",
+      "created_at": "2026-02-24T21:22:37.367Z"
+    },
+    {
+      "id": 100,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 40 minutes",
+      "created_at": "2026-02-24T21:22:37.372Z"
+    },
+    {
+      "id": 101,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:22:37.377Z"
+    },
+    {
+      "id": 102,
+      "vehicle_id": 3,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:22:42.355Z"
+    },
+    {
+      "id": 103,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:22:42.360Z"
+    },
+    {
+      "id": 104,
+      "vehicle_id": 1,
+      "from_state": "LOW_POWER",
+      "to_state": "CHARGING",
+      "reason": "Maintenance completed - starting charge cycle",
+      "created_at": "2026-02-24T21:23:32.422Z"
+    },
+    {
+      "id": 105,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Battery charged to 90%",
+      "created_at": "2026-02-24T21:23:47.423Z"
+    },
+    {
+      "id": 106,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "CHARGING",
+      "reason": "Maintenance completed - starting charge cycle",
+      "created_at": "2026-02-24T21:23:47.433Z"
+    },
+    {
+      "id": 107,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Battery charged to 98%",
+      "created_at": "2026-02-24T21:23:52.425Z"
+    },
+    {
+      "id": 108,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 33 minutes",
+      "created_at": "2026-02-24T21:23:57.426Z"
+    },
+    {
+      "id": 109,
+      "vehicle_id": 1,
+      "from_state": "LOW_POWER",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:24:07.427Z"
+    },
+    {
+      "id": 110,
+      "vehicle_id": 2,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:24:07.433Z"
+    },
+    {
+      "id": 111,
+      "vehicle_id": 3,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:24:07.441Z"
+    },
+    {
+      "id": 112,
+      "vehicle_id": 4,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:24:07.449Z"
+    },
+    {
+      "id": 113,
+      "vehicle_id": 5,
+      "from_state": "MAINTENANCE",
+      "to_state": "IN_SERVICE",
+      "reason": "Demand spike - returning to service",
+      "created_at": "2026-02-24T21:24:07.456Z"
+    },
+    {
+      "id": 114,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 34 minutes",
+      "created_at": "2026-02-24T21:24:12.425Z"
+    },
+    {
+      "id": 115,
+      "vehicle_id": 2,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:24:12.431Z"
+    },
+    {
+      "id": 116,
+      "vehicle_id": 3,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 33 minutes",
+      "created_at": "2026-02-24T21:24:12.442Z"
+    },
+    {
+      "id": 117,
+      "vehicle_id": 4,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 41 minutes",
+      "created_at": "2026-02-24T21:24:12.451Z"
+    },
+    {
+      "id": 118,
+      "vehicle_id": 5,
+      "from_state": "IN_SERVICE",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:24:12.459Z"
+    },
+    {
+      "id": 119,
+      "vehicle_id": 3,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:24:17.427Z"
+    },
+    {
+      "id": 120,
+      "vehicle_id": 4,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 0%",
+      "created_at": "2026-02-24T21:24:17.439Z"
+    },
+    {
+      "id": 121,
+      "vehicle_id": 1,
+      "from_state": "LOW_POWER",
+      "to_state": "CHARGING",
+      "reason": "Maintenance completed - starting charge cycle",
+      "created_at": "2026-02-24T21:24:32.459Z"
+    },
+    {
+      "id": 122,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Battery charged to 97%",
+      "created_at": "2026-02-24T21:24:42.470Z"
+    },
+    {
+      "id": 123,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 35 minutes",
+      "created_at": "2026-02-24T21:24:47.481Z"
+    },
+    {
+      "id": 124,
+      "vehicle_id": 1,
+      "from_state": "LOW_POWER",
+      "to_state": "CHARGING",
+      "reason": "Manual charging initiated",
+      "created_at": "2026-02-24T21:25:12.514Z"
+    },
+    {
+      "id": 125,
+      "vehicle_id": 1,
+      "from_state": "CHARGING",
+      "to_state": "IN_SERVICE",
+      "reason": "Battery charged to 93%",
+      "created_at": "2026-02-24T21:25:17.522Z"
+    },
+    {
+      "id": 126,
+      "vehicle_id": 1,
+      "from_state": "IN_SERVICE",
+      "to_state": "LOW_POWER",
+      "reason": "Idle for 36 minutes",
+      "created_at": "2026-02-24T21:25:22.543Z"
+    },
+    {
+      "id": 127,
+      "vehicle_id": 1,
+      "from_state": "LOW_POWER",
+      "to_state": "MAINTENANCE",
+      "reason": "Low battery: 15%",
+      "created_at": "2026-02-24T21:28:39.585Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": 1,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 8%",
+      "created_at": "2026-02-24T21:10:29.913Z"
+    },
+    {
+      "id": 2,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 13%",
+      "created_at": "2026-02-24T21:10:49.891Z"
+    },
+    {
+      "id": 3,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 12%",
+      "created_at": "2026-02-24T21:10:59.908Z"
+    },
+    {
+      "id": 4,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 15%",
+      "created_at": "2026-02-24T21:11:24.940Z"
+    },
+    {
+      "id": 5,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 11%",
+      "created_at": "2026-02-24T21:11:29.940Z"
+    },
+    {
+      "id": 6,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 8%",
+      "created_at": "2026-02-24T21:11:29.943Z"
+    },
+    {
+      "id": 7,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 4%",
+      "created_at": "2026-02-24T21:11:29.948Z"
+    },
+    {
+      "id": 8,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 15%",
+      "created_at": "2026-02-24T21:11:34.943Z"
+    },
+    {
+      "id": 9,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 14%",
+      "created_at": "2026-02-24T21:11:49.921Z"
+    },
+    {
+      "id": 10,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 11%",
+      "created_at": "2026-02-24T21:12:09.957Z"
+    },
+    {
+      "id": 11,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 7%",
+      "created_at": "2026-02-24T21:12:09.960Z"
+    },
+    {
+      "id": 12,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 4%",
+      "created_at": "2026-02-24T21:12:09.965Z"
+    },
+    {
+      "id": 13,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:12:09.974Z"
+    },
+    {
+      "id": 14,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 8%",
+      "created_at": "2026-02-24T21:12:14.967Z"
+    },
+    {
+      "id": 15,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 7%",
+      "created_at": "2026-02-24T21:13:50.039Z"
+    },
+    {
+      "id": 16,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 3%",
+      "created_at": "2026-02-24T21:13:50.044Z"
+    },
+    {
+      "id": 17,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:13:50.048Z"
+    },
+    {
+      "id": 18,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:13:50.054Z"
+    },
+    {
+      "id": 19,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 2%",
+      "created_at": "2026-02-24T21:13:55.037Z"
+    },
+    {
+      "id": 20,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 3%",
+      "created_at": "2026-02-24T21:16:27.112Z"
+    },
+    {
+      "id": 21,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:16:27.117Z"
+    },
+    {
+      "id": 22,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:16:27.121Z"
+    },
+    {
+      "id": 23,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:16:27.127Z"
+    },
+    {
+      "id": 24,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:16:32.115Z"
+    },
+    {
+      "id": 25,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 13%",
+      "created_at": "2026-02-24T21:17:17.179Z"
+    },
+    {
+      "id": 26,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:17:57.185Z"
+    },
+    {
+      "id": 27,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:17:57.199Z"
+    },
+    {
+      "id": 28,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 15%",
+      "created_at": "2026-02-24T21:18:02.193Z"
+    },
+    {
+      "id": 29,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:18:02.199Z"
+    },
+    {
+      "id": 30,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:18:02.206Z"
+    },
+    {
+      "id": 31,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 11%",
+      "created_at": "2026-02-24T21:18:12.214Z"
+    },
+    {
+      "id": 32,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:18:12.219Z"
+    },
+    {
+      "id": 33,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:18:12.229Z"
+    },
+    {
+      "id": 34,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:18:17.215Z"
+    },
+    {
+      "id": 35,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:18:17.220Z"
+    },
+    {
+      "id": 36,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:22:37.362Z"
+    },
+    {
+      "id": 37,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:22:37.379Z"
+    },
+    {
+      "id": 38,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:22:42.356Z"
+    },
+    {
+      "id": 39,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:22:42.362Z"
+    },
+    {
+      "id": 40,
+      "vehicle_id": 2,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:24:12.435Z"
+    },
+    {
+      "id": 41,
+      "vehicle_id": 5,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:24:12.463Z"
+    },
+    {
+      "id": 42,
+      "vehicle_id": 3,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:24:17.430Z"
+    },
+    {
+      "id": 43,
+      "vehicle_id": 4,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 0%",
+      "created_at": "2026-02-24T21:24:17.443Z"
+    },
+    {
+      "id": 44,
+      "vehicle_id": 1,
+      "type": "MAINTENANCE_REQUIRED",
+      "description": "Vehicle requires maintenance: Low battery: 15%",
+      "created_at": "2026-02-24T21:28:39.587Z"
+    }
+  ],
+  "_nextId": {
+    "vehicles": 6,
+    "vehicle_state_history": 128,
+    "alerts": 45
+  }
+}

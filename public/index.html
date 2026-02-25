@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fleet Power & Health Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚛 Fleet Power & Health Automation System</h1>
+            <div class="last-updated">Last Updated: <span id="lastUpdated">Loading...</span></div>
+        </header>
+
+        <!-- KPI Cards -->
+        <section class="kpi-section">
+            <div class="kpi-card">
+                <h3>Total Vehicles</h3>
+                <div class="kpi-value" id="totalVehicles">-</div>
+            </div>
+            <div class="kpi-card">
+                <h3>In Service</h3>
+                <div class="kpi-value" id="inServiceCount">-</div>
+            </div>
+            <div class="kpi-card">
+                <h3>Alerts (24h)</h3>
+                <div class="kpi-value alert-count" id="alertCount">-</div>
+            </div>
+            <div class="kpi-card">
+                <h3>Avg Battery</h3>
+                <div class="kpi-value" id="avgBattery">-</div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+            <div class="chart-container">
+                <h3>Fleet Status Distribution</h3>
+                <canvas id="statusChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3>Battery Levels</h3>
+                <canvas id="batteryChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Fleet Table -->
+        <section class="table-section">
+            <div class="section-header">
+                <h3>Vehicle Status</h3>
+                <button onclick="refreshData()" class="refresh-btn">🔄 Refresh</button>
+            </div>
+            <table id="vehicleTable">
+                <thead>
+                    <tr>
+                        <th>Vehicle</th>
+                        <th>Status</th>
+                        <th>Battery</th>
+                        <th>Idle Time</th>
+                        <th>Last Update</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="vehicleTableBody">
+                    <tr><td colspan="6">Loading...</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Recent Alerts -->
+        <section class="alerts-section">
+            <h3>Recent Alerts</h3>
+            <div id="alertsList" class="alerts-list">
+                Loading alerts...
+            </div>
+        </section>
+    </div>
+
+    <!-- Manual Override Modal -->
+    <div id="overrideModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeOverrideModal()">&times;</span>
+            <h3>Manual State Override</h3>
+            <form id="overrideForm">
+                <input type="hidden" id="vehicleId">
+                <label>Vehicle: <span id="vehicleName"></span></label>
+                <label>
+                    New State:
+                    <select id="newState" required>
+                        <option value="">Select State</option>
+                        <option value="IN_SERVICE">In Service</option>
+                        <option value="CHARGING">Charging</option>
+                        <option value="LOW_POWER">Low Power</option>
+                        <option value="MAINTENANCE">Maintenance</option>
+                    </select>
+                </label>
+                <label>
+                    Reason:
+                    <input type="text" id="reason" placeholder="Enter reason for override" required>
+                </label>
+                <button type="submit">Apply Override</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
